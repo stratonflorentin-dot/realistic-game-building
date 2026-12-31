@@ -1,5 +1,11 @@
 # People
 
+## Bodies and faces
+- Keep one professional body with clean topology and a good skeleton underneath, and give it a new outside: fit the clean body to your detailed sculpture or generated model, then bake the colour and folds onto it. The detailed model is only a source for the bake; it never goes into the game. The pose of both must be the same while baking, hands above all.
+- Vary bodies with measured values, not one overall scale: height, muscle, fat, neck, shoulders, chest, waist, hips, arm and leg length. Mix two or three heads per region of the face to get a new one. Keep something uneven or unusual in every important face.
+- Generated models are weakest at hair and at joining parts. Make hair separately; join head, hands and body by hand and match the skin colour at the neck before baking.
+- MetaHuman (inside Unreal since 5.6) gives film-quality people with body sliders and a face rig, but wants a strong graphics card. On weak hardware use a crowd library for everybody.
+
 ## Skin
 - Colour comes from two things: melanin and blood. Lips, nose, ears, cheeks and knuckles carry more blood; forehead and outer arms more melanin; palms less. Bake this into the texture once: it costs nothing while playing.
 - Pores and fine folds in the normal map, uneven shine (forehead and nose shinier), and a cheap skin shading model instead of film-quality scattering.
@@ -15,6 +21,7 @@
 - Real strands (grooms) are for strong graphics cards and cutscenes.
 
 ## Clothes that move
+- **Give clothes the bone weights of the body underneath** (Blender: Data Transfer modifier, source = the rigged body, Vertex Data > Vertex Groups, placed before the Armature modifier, then apply). Better than automatic weights, because the body was weighted by a professional. Hard things such as earrings, watches and helmets get 100 % of one bone.
 - Cloth is held at some points and hangs free at others. Find the hems of shirts, coats, skirts, sleeves and shorts, and paint how loose each point is into the vertex colour: 0 where it is held, 1 at the free edge.
 - One spring per person at the hips (position lags behind movement) gives a direction; the material pushes loose points that way and adds a small flutter. One small calculation per person, good for crowds. It does not collide with the legs, so keep the reach small.
 - Full cloth simulation only for the hero near the camera.
@@ -30,6 +37,10 @@
 - A bought or recorded motion made for one camera or body: move the camera or attach the thing differently, but do not rebuild every motion. Rebuilt ones gave rubber fingers in the example studied.
 - Watch the whole loop of a generated or downloaded motion on a person before using it. Do not give the same motion to everybody.
 - Being pushed: stagger, fall as a physical body, stay a moment, get up over the knees. A body needs a physics asset for this, otherwise it silently does nothing.
+
+- A person made of several meshes (head, body, clothes, bag) needs one leader: set the others to follow its pose (Unreal: Set Leader Pose Component, target = the follower, leader = the body). Otherwise legs stay behind in the old pose. It is also cheaper than one animation per part.
+- New body, but hand sockets and motions belong to the old one: keep the old mesh hidden as leader, set it to refresh its bones always, and let the new one follow. Good for a trial; for a crowd put the sockets on the new skeleton instead, a hidden body still costs time.
+- Hair that vanishes a few steps away: the detail levels of head, body and hair change at different distances. Tie them together (LOD Sync).
 
 ## Checks
 - Direction of travel against direction of the nose (nose point minus back of head). More than 30 degrees apart: walking sideways or backwards.

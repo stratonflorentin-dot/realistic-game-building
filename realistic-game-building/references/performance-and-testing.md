@@ -49,3 +49,11 @@
 
 ## Studying a reference video
 Note title, author, length and address. Read the captions if there are any; look at stills through the whole length, a few closely. Write a table: what makes it real / what we have / what we do. Say what was not watched or heard. AI-made or painted clips show a goal, not what a computer can draw.
+
+## Project basics that save time later
+- Take ready packs into a separate throw-away project first, sort them there, and bring over only what is used.
+- Change a pack through child Blueprints, not in the original. Then an update or a mistake can be undone.
+- Computer players that shoot or talk but never take a step: there is no navigation mesh where they stand. Show it (key P in the Unreal editor) before looking for faults in their behaviour.
+- The camera sees through walls and heads when close: reduce the near clip plane (default 10 cm; 1 to 3 cm indoors) and also shorten the camera arm.
+- Blurred textures: a tutorial that sets the texture pool to 10,000 MB assumes a big graphics card. With integrated graphics the pool is taken from the main memory. Measure what the scene needs, reduce sizes, then set the pool.
+- A template gives a playable start in minutes: walking, weapons, cars, simple enemies. It does not give a world. Use it to learn the parts, then replace look, people and rules.

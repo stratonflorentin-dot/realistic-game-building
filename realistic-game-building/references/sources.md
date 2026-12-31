@@ -8,6 +8,11 @@ Only ideas were taken. "Captions" means the automatic or given captions were rea
 | [San Andreas Was Tiny. Why Did It Feel Endless?](https://www.youtube.com/watch?v=DEMKCIRhBDE) (Infinite Gaming, 5:09) | Five ways to make a small map feel large | captions |
 | [I Rebuilt the GTA 6 in 12 Days With AI](https://www.youtube.com/watch?v=4FY24viqSgU) (Can It Code?, 16:46) and its [prompt list](https://github.com/canitcode/vice-beach-prompts) (no licence: ideas only) | Small steps, prop list, building kit, window rooms, crowd texture, police, measuring | captions, page read |
 | [My Bodycam Game Look REAL](https://www.youtube.com/watch?v=lkcdonBilJA) (Enigma, 9:33, sponsored by an AI service) | Light only from real sources, camera faults, worn surfaces, few things placed many times, sound from one microphone | captions, 12 stills |
+| [How to Make Realistic 3D Character in Less Than a Day with AI](https://www.youtube.com/watch?v=4uy8X28k49U) (Stefan 3D AI, 16:45, promotes an AI service) | Clean body under a detailed outside, baking, bone weights copied from the body | captions |
+| [How To Create Metahumans In Unreal Engine 5.6](https://www.youtube.com/watch?v=TGrE4qaD2ME) (Smart Poly, 6:21) | Which body measurements to vary, mixing heads | captions |
+| [Third Person Shooter in 15 Minutes](https://www.youtube.com/watch?v=NhibwqtNBaA) (Gorka Games, 18:54) | Templates, child Blueprints, navigation mesh, hidden leader body | captions |
+| [Tactical Shooter, Episode 1](https://www.youtube.com/watch?v=PDZIiSBYrUY) (KarltyDEV, 30:39) | Clean project, near clip plane, leader pose, detail levels of hair | captions |
+| [Anyone Can Now Make Triple-A Games](https://www.youtube.com/watch?v=9BrAHpc1eEM) (Gorka Games, 2:43) | Showcase only: single makers buy scenery and spend their time on play | captions |
 | [GTA V walkthrough](https://www.youtube.com/watch?v=xv3wFGGeIsI) (MKIceAndFire, 17 h) | Hair edges, lived-in rooms, worn ground, staged talk | 30 stills |
 | [Make Your Character Feel AAA](https://www.youtube.com/watch?v=qVESwB_vjAM) (Gorka Games) | Layers of movement, hand sockets, soft shoulders | captions, stills |
 | [How to Create GTA in Unreal Engine 5](https://www.youtube.com/watch?v=_RNuZmvNIkg) (Gorka Games) | Wanted level, traffic, frightened people | captions in part |

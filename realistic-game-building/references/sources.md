@@ -22,6 +22,9 @@ Only ideas were taken. "Captions" means the automatic or given captions were rea
 | [I made GTA 6 in Unreal Engine 5](https://www.youtube.com/watch?v=2HgL9gkg31k) (FatalShotty) | One place finished completely | captions |
 | [GTA 6 style course](https://www.youtube.com/watch?v=aV0YOewS8LQ) (Unreal Blueprint Vault) | Footsteps by surface, health, police senses | stills, chapters |
 | [Plugins I actually use](https://www.youtube.com/watch?v=2jIKdjS5uuM) (TUF) | Real sky photographs, one weather switch | captions |
+| [William Faucher](https://www.youtube.com/@williamfaucher) | Light, fog, camera, night, dropping things with physics, own scans | captions of 72 of 78 videos collected; the passages with methods read, not every word; pictures not studied |
+| [pwnisher](https://www.youtube.com/@pwnisher) | Wear and own textures, placing by rule, reference and composition, planning | the same for 21 of 121; the rest are mostly contests, montages and short films |
+| [Jonathan Winbush](https://www.youtube.com/@jonathanwinbush) | Painted surfaces, decals, patterned light, motion clean-up, import habits | the same for 83 of 583, chosen by title; the rest is mostly motion design, other programs and news |
 | [nobody](https://github.com/EddizEge/nobody) (MIT) | Skin from melanin and blood | readme and code |
 | [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) (MIT) | Ready people | used |
 | [Poly Haven](https://polyhaven.com) (CC0) | Skies, materials, props | used |

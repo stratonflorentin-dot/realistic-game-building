@@ -21,7 +21,7 @@
 
 ## When the graphics chip hangs (for example DXGI_ERROR_DEVICE_HUNG)
 - Stop all drawing tests, keep the log, tell the user. Do not start again and hope.
-- One Unreal at a time, never beside a rendering Blender or a playing video.
+- One Unreal at a time, never beside a rendering Blender or a playing video. Imports and map scripts use the chip too, not only play tests: close browser pages with video for those as well, or run them on the software renderer.
 - Even, quick frames followed by one that never ends point to the driver rather than to load. A newer driver is the user's to install.
 - Work goes on without the chip: Unreal can draw with Microsoft's software renderer. On Windows start with `-dpcvars=r.GraphicsAdapter=<index>` for the adapter named "Microsoft Basic Render Driver" (vendor 1414 in the log) and check the log that it was really used. Slow, but good for films at 960x540 with a fixed time step.
 - Material and mesh imports need a renderer: with `-nullrhi` shaders do not compile. Use null rendering only for Blueprint-only steps.

@@ -14,6 +14,7 @@ Collected from gameplay videos, tutorials, open repositories and from building a
 | Faces, skin, hair, clothes, movement | [references/people.md](references/people.md) |
 | Streets, buildings, rooms, land, sky, water, map design | [references/world.md](references/world.md) |
 | Materials, dirt, light, baked light, plants, game parts in Unreal | [references/unreal-methods.md](references/unreal-methods.md) |
+| Camera, day and night mood, fog, wear, filling shops and streets, placing by rule | [references/camera-mood-and-dressing.md](references/camera-mood-and-dressing.md) |
 | Cars, bikes, crashes, smoke, getting in and out | [references/vehicles.md](references/vehicles.md) |
 | Crowds, street games, fear, police, missions, animals | [references/life.md](references/life.md) |
 | Frame time, crashes of the graphics chip, test method | [references/performance-and-testing.md](references/performance-and-testing.md) |
@@ -49,6 +50,7 @@ Collected from gameplay videos, tutorials, open repositories and from building a
 | Everybody alike | Too few faces, one walk, one speed | Other heads, clothes, ages, speeds and start moments |
 | Plastic ground or walls, white shine at low angles | Specular left at 0.5, one roughness, no large variation | unreal-methods.md, "Surfaces" |
 | Dead street | Nothing moves without the player | Wind, doors, talking groups, children, animals, traffic |
+| Shelves, heaps and rubble look like toys | Single random things, evenly spread | Rows with gaps, heaps that really fell, clusters: camera-mood-and-dressing.md |
 | Small world | You can see all of it | Haze, bends, hills; see "map design" in world.md |
 | Buildings look fixed | Doors and windows are part of the wall | Separate moving parts and rooms behind them |
 

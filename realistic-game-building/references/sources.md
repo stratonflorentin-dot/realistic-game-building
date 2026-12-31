@@ -13,6 +13,7 @@ Only ideas were taken. "Captions" means the automatic or given captions were rea
 | [Third Person Shooter in 15 Minutes](https://www.youtube.com/watch?v=NhibwqtNBaA) (Gorka Games, 18:54) | Templates, child Blueprints, navigation mesh, hidden leader body | captions |
 | [Tactical Shooter, Episode 1](https://www.youtube.com/watch?v=PDZIiSBYrUY) (KarltyDEV, 30:39) | Clean project, near clip plane, leader pose, detail levels of hair | captions |
 | [Anyone Can Now Make Triple-A Games](https://www.youtube.com/watch?v=9BrAHpc1eEM) (Gorka Games, 2:43) | Showcase only: single makers buy scenery and spend their time on play | captions |
+| [Unreal Sensei](https://www.youtube.com/@unrealsensei/videos) (whole channel on 31 December 2026: 43 videos, about 45 hours; some sell a course or are sponsored) | unreal-methods.md | captions of all 43 collected and searched for tips and warnings; the chapters on material, light, scenery, wear and play read closely; repeated beginner lessons only searched; pictures not studied |
 | [GTA V walkthrough](https://www.youtube.com/watch?v=xv3wFGGeIsI) (MKIceAndFire, 17 h) | Hair edges, lived-in rooms, worn ground, staged talk | 30 stills |
 | [Make Your Character Feel AAA](https://www.youtube.com/watch?v=qVESwB_vjAM) (Gorka Games) | Layers of movement, hand sockets, soft shoulders | captions, stills |
 | [How to Create GTA in Unreal Engine 5](https://www.youtube.com/watch?v=_RNuZmvNIkg) (Gorka Games) | Wanted level, traffic, frightened people | captions in part |
